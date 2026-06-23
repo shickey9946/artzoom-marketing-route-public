@@ -1,0 +1,11 @@
+Thumbs.db
+.DS_Store
+*.pyc
+geocode.py
+
+# Keep locally but keep out of Git
+Boston_Poster_QR_1.psd
+Boston_Poster_QR_2(Quad).pdf
+Boston_Poster_QR_2(Quad).psd
+marketing_route_notes.md
+handoff_for_nav_6-12.md
